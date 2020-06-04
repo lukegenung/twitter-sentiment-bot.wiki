@@ -1,4 +1,7 @@
-# Code
+# Instructions
+Building a sentiment analysis model using NLTK.
+
+**Code**
 
 **Collect the training data**
 1. Use NLTK’s Twitter samples for pre-labeled training data:
